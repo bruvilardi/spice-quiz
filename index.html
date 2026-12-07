@@ -267,7 +267,7 @@ function result() {
   window.scrollTo(0, 0);
   document.getElementById("again").onclick = () => { answers = []; question(0); };
   document.getElementById("copy").onclick = async () => {
-    const t = `Fiz o quiz da palestra Spice Up Your Brand e eu sou a ${p.name} Spice! E você, qual Spice Girl é?`;
+    const t = `Fiz o quiz da palestra Spice Up Your Brand e eu sou a ${p.name} Spice! E você, qual Spice Girl é? spice-quiz.vercel.app`;
     const toast = document.getElementById("toast");
     try { await navigator.clipboard.writeText(t); toast.textContent = "Copiado! Cole onde quiser compartilhar."; }
     catch (e) { toast.textContent = t; }
