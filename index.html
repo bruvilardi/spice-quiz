@@ -13,7 +13,7 @@
    COLOUR and TYPE: papel #F7F5F0 e obsidiana #141414, as cinco cores das personas; Mustang Sans, DM Sans, Space Mono
    LAYOUT: uma coluna, uma pergunta por tela, botões grandes ao alcance do polegar */
 @font-face{font-family:"Mustang Sans";src:url(fonts/MustangSans.otf) format("opentype");font-display:swap}
-:root{color-scheme:light;--papel:#F7F5F0;--ink:#141414;--grafite:#555;--posh:#D4D8DD;--scary:#E5A91A;--sporty:#0057FF;--baby:#FF7EB6;--ginger:#E62020;--gingerT:#C8161B}
+:root{color-scheme:light;--papel:#F7F5F0;--ink:#141414;--grafite:#555;--posh:#141414;--scary:#E5A91A;--sporty:#0057FF;--baby:#FF7EB6;--ginger:#E62020;--gingerT:#C8161B}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;background:var(--papel);color:var(--ink)}
 body{font:17px/1.5 "DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;min-height:100svh}
@@ -104,7 +104,7 @@ button:focus-visible{outline:3px solid var(--sporty);outline-offset:3px}
 <script>
 {
 const P = {
-  posh:   { name: "Posh",   real: "Victoria Beckham", color: "#D4D8DD", dark: false, img: "img/card_victoria.jpg",
+  posh:   { name: "Posh",   real: "Victoria Beckham", color: "#141414", dark: true, img: "img/card_victoria.jpg",
             text: "Você tem uma ética de trabalho incansável, olhar cirúrgico para detalhes e dificuldade em abrir mão do controle quando acredita em uma visão. Quem olha de fora pode achar que você é sério demais, mas quem convive com você sabe que o seu humor ácido e autodepreciativo é o ponto alto de qualquer conversa." },
   sporty: { name: "Sporty", real: "Melanie C", color: "#0057FF", dark: true, img: "img/card_melc.jpg",
             text: "Introspectivo, dedicado e extremamente pé no chão. Você leva o seu trabalho a sério e não gosta de superficialidade, mas quando se sente à vontade ou entra em ação, solta um lado confiante, espirituoso e impossível de ignorar. É a pessoa confiável que sustenta a estrutura sem precisar de holofote o tempo todo." },
